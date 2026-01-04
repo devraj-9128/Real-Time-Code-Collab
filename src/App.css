@@ -1,0 +1,128 @@
+/*Home page*/
+.homePageWrapper{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.formWrapper{
+    background: rgb(79, 138, 138);
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90%;
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    color: rgb(1, 65, 67);
+}
+.inputGroup{
+    display: flex;
+    flex-direction: column;
+
+}
+.mainLabel{
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+.homePageLogo{
+    height: 50px;
+    margin-bottom: 20px;
+}
+.inputBox{
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    margin-bottom: 12px;
+    background: #eee;
+    font-size: 15px;
+    font-weight: bold;
+}
+.btn{
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.joinbtn{
+    background: rgb(2, 98, 101);
+    width: 100px;
+    margin-left: auto;
+}
+.joinbtn:hover{
+    background: rgb(21, 114, 117);
+}
+.createInfo{
+    margin: 0 auto;
+    margin-top: 20px;
+}
+.createNewId{
+    color: rgb(0, 51, 53);
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 1px solid rgb(0, 51, 53);
+    transition: all 0.3s ease-in-out;
+}
+.createNewId:hover{
+    color: rgb(15, 79, 81);
+}
+
+
+
+/*Editor page*/
+
+.mainWrap{
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    height: 100vh;
+}
+
+.aside{
+    background: rgb(14, 141, 146);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+
+    /* to make it fixed and non-scrollable */
+    
+}
+.asideInner{
+    flex: 1;
+}
+
+.clientsList{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.client{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-weight: bold;
+}
+.userName{
+    margin-top: 10px;
+}
+.logo{
+    border-bottom: 1px solid rgb(2, 79, 82);
+    padding-bottom: 10px;
+}
+.logoImg{
+    height: 55px;
+}
+
+.leaveBtn{
+    width: 100%;
+    margin-top: 20px;
+    background: rgb(5, 108, 111);
+}
+.leaveBtn:hover{
+    background: rgb(2, 89, 188);
+}
